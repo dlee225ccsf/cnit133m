@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A plain-language report comparing Apache Cordova, Flutter and React Native for building mobile apps." />
+    <meta name="theme-color" content="#1f4e79" />
+    <title>Short Task - Comparing Hybrid Solutions</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to the report</a>
+
+    <header class="site-header">
+      <div class="container">
+        <p class="eyebrow">Short Task</p>
+        <h1>Comparing Hybrid Solutions</h1>
+        <p class="subtitle">Apache Cordova, Flutter and React Native: which one should our company use to build mobile apps?</p>
+      </div>
+    </header>
+
+    <main id="main" class="container">
+
+      <section aria-labelledby="summary-heading" class="card">
+        <h2 id="summary-heading">The short answer</h2>
+        <p>
+          For a new app today, most teams should choose <strong>React Native</strong> or <strong>Flutter</strong>.
+          Apache Cordova is the oldest of the three. It is still useful, but it is now kept up by volunteers
+          rather than a large company, so it is best for simple apps or for turning an existing website into a phone app.
+        </p>
+        <ul class="summary-list">
+          <li><strong>Choose React Native</strong> if our developers already know JavaScript or React.</li>
+          <li><strong>Choose Flutter</strong> if we want the app to look exactly the same on every device, and we are willing to learn a new language called Dart.</li>
+          <li><strong>Choose Apache Cordova</strong> only for a simple app, or to wrap an existing web app quickly.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="terms-heading" class="card">
+        <h2 id="terms-heading">Key terms in plain words</h2>
+        <dl class="terms">
+          <dt>Native app</dt>
+          <dd>An app built with the tools of one type of phone, such as Swift for iPhone or Kotlin for Android. It is fast and polished, but a separate build is usually needed for each type of phone.</dd>
+
+          <dt>Cross-platform</dt>
+          <dd>One set of code that works on more than one type of device, such as iPhone and Android.</dd>
+
+          <dt>Hybrid app</dt>
+          <dd>An app written with web skills (HTML, CSS and JavaScript) that runs inside a built-in web window on the phone. It can still use phone features such as the camera and GPS.</dd>
+
+          <dt>WebView</dt>
+          <dd>A small web browser built into an app. It shows the app's pages without opening a separate browser.</dd>
+
+          <dt>Plugin</dt>
+          <dd>An add-on that lets app code use a phone feature, such as the camera, contacts or location.</dd>
+        </dl>
+      </section>
+
+      <section aria-labelledby="compare-heading" class="card">
+        <h2 id="compare-heading">Side-by-side comparison</h2>
+        <p>The table below gives the main differences. The sections after it explain each technology in more detail.</p>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Apache Cordova, Flutter and React Native compared</caption>
+            <thead>
+              <tr>
+                <th scope="col">Question</th>
+                <th scope="col">Apache Cordova</th>
+                <th scope="col">Flutter</th>
+                <th scope="col">React Native</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">What it is</th>
+                <td>Web pages (HTML, CSS, JavaScript) packed into a phone app</td>
+                <td>A toolkit that draws every screen itself</td>
+                <td>A toolkit that uses JavaScript but shows real phone buttons and screens</td>
+              </tr>
+              <tr>
+                <th scope="row">Who looks after it</th>
+                <td>Volunteers in the Apache Software Foundation community</td>
+                <td>Google, with an open-source community</td>
+                <td>Meta (the company behind Facebook), with an open-source community</td>
+              </tr>
+              <tr>
+                <th scope="row">Language to learn</th>
+                <td>HTML, CSS and JavaScript</td>
+                <td>Dart</td>
+                <td>JavaScript or TypeScript, with React</td>
+              </tr>
+              <tr>
+                <th scope="row">Devices supported</th>
+                <td>Android and iPhone, plus desktop through Electron</td>
+                <td>Android, iPhone, web browsers, Windows, macOS and Linux</td>
+                <td>Android and iPhone; Windows and macOS through Microsoft add-ons</td>
+              </tr>
+              <tr>
+                <th scope="row">Look and feel</th>
+                <td>Looks like a web page unless styled with care</td>
+                <td>Looks the same on every device</td>
+                <td>Looks and behaves like the phone's own buttons and menus</td>
+              </tr>
+              <tr>
+                <th scope="row">Speed on busy screens</th>
+                <td>Fine for simple apps; can feel slow with heavy use</td>
+                <td>Fast, and strong at smooth animation</td>
+                <td>Fast, and close to a true native app</td>
+              </tr>
+              <tr>
+                <th scope="row">Phone features (camera, GPS, contacts)</th>
+                <td>Plugins</td>
+                <td>Packages that connect to the phone</td>
+                <td>Libraries and native modules</td>
+              </tr>
+              <tr>
+                <th scope="row">Ease of hiring developers</th>
+                <td>Easy: many people know web skills</td>
+                <td>Harder: fewer people know Dart</td>
+                <td>Easy: many people know JavaScript and React</td>
+              </tr>
+              <tr>
+                <th scope="row">Long-term outlook</th>
+                <td>Still maintained, but with little new development</td>
+                <td>Active, backed by Google</td>
+                <td>Active, backed by Meta</td>
+              </tr>
+              <tr>
+                <th scope="row">Best fit</th>
+                <td>Simple apps and quick wraps of existing websites</td>
+                <td>Custom-designed apps that must look the same everywhere</td>
+                <td>Mobile apps that need a native feel, from teams with web skills</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="cordova-heading" class="card">
+        <h2 id="cordova-heading">1. Apache Cordova</h2>
+
+        <h3>What it is</h3>
+        <p>
+          Apache Cordova lets a team build a phone app with the same web skills used for websites. The app is a set of
+          web pages that runs inside a WebView on the phone. Plugins let the app reach phone features such as the camera,
+          GPS, contacts, files and motion sensors.
+        </p>
+        <p>
+          Cordova started as PhoneGap. The company Nitobi created it in 2009, and Adobe bought Nitobi in 2011.
+          Adobe then gave the open-source code to the Apache Software Foundation, which renamed it Apache Cordova.
+          Adobe shut down its PhoneGap Build service in 2020, and PhoneGap is no longer actively developed.
+          Cordova itself is still maintained, but by volunteers. Many teams now use newer tools, such as Capacitor
+          from the Ionic team.
+        </p>
+
+        <h3>Main features</h3>
+        <ul>
+          <li>Uses the web languages HTML, CSS and JavaScript.</li>
+          <li>Plugins for the camera, GPS, contacts, file storage, motion sensors and network status.</li>
+          <li>Works with web tools such as Bootstrap, so the design can use ready-made parts.</li>
+          <li>One code project can produce the app for Android and iPhone.</li>
+        </ul>
+
+        <h3>Platforms and devices</h3>
+        <p>
+          The official Cordova platforms are Android and iOS (iPhone and iPad), plus Electron for desktop computers.
+          Other platforms come from add-ons built by the community.
+        </p>
+
+        <h3>Languages and development tools</h3>
+        <p>
+          The coding language is plain web code. Developers use a code editor such as VS Code, the Cordova command-line
+          tools, Xcode to build for iPhone, and Android Studio to build for Android.
+        </p>
+
+        <h3>Advantages</h3>
+        <ul>
+          <li>Easy to start if we already have a website or web team.</li>
+          <li>Reuses web code and web skills, so there is less to learn.</li>
+          <li>Quick for simple apps and for testing an idea.</li>
+          <li>Many plugins are available for common phone features.</li>
+        </ul>
+
+        <h3>Disadvantages</h3>
+        <ul>
+          <li>Not backed by a large company, so new features arrive slowly.</li>
+          <li>Some plugins may be out of date, and their quality varies.</li>
+          <li>Busy screens, such as long scrolling lists, can feel slower than a native app.</li>
+          <li>Adobe's PhoneGap Build service, which once built apps in the cloud, no longer exists.</li>
+        </ul>
+
+        <h3>Best suited for</h3>
+        <p>
+          Simple apps such as forms, information pages or a company website packed as a phone app. It is a low-risk
+          way to try an idea, but a poor choice for a large, long-lived app that needs a polished feel.
+        </p>
+      </section>
+
+      <section aria-labelledby="flutter-heading" class="card">
+        <h2 id="flutter-heading">2. Flutter</h2>
+
+        <h3>What it is</h3>
+        <p>
+          Flutter is a toolkit from Google for building apps in the Dart language. Flutter draws every button, list and
+          screen itself, so the app looks the same on every device. It does not use the phone's own buttons.
+        </p>
+
+        <h3>Main features</h3>
+        <ul>
+          <li>One code project for phones, tablets, web and desktop.</li>
+          <li>Ready-made building blocks (called widgets) in an Android style and an iPhone style.</li>
+          <li>Hot reload: developers see code changes on screen within seconds.</li>
+          <li>Strong support for smooth animation.</li>
+        </ul>
+
+        <h3>Platforms and devices</h3>
+        <p>
+          Flutter's official documentation lists Android, iOS, web browsers, Windows, macOS and Linux as supported
+          deployment targets.
+        </p>
+
+        <h3>Languages and development tools</h3>
+        <p>
+          Developers write in Dart, using the Flutter software kit. Common tools are VS Code and Android Studio, plus
+          Xcode for iPhone builds.
+        </p>
+
+        <h3>Advantages</h3>
+        <ul>
+          <li>The app looks the same on every device, which makes design work simpler.</li>
+          <li>Fast and smooth, with strong animation support.</li>
+          <li>One team and one code project can cover several types of device.</li>
+          <li>Backed by Google, with good official learning material.</li>
+        </ul>
+
+        <h3>Disadvantages</h3>
+        <ul>
+          <li>Dart is less common than JavaScript, so hiring can take longer.</li>
+          <li>Developers who know web skills must learn a new language and a new way of building screens.</li>
+          <li>The web version is less suited to websites that depend on search engines.</li>
+        </ul>
+
+        <h3>Best suited for</h3>
+        <p>
+          Apps with a custom design, apps that need smooth animation, and apps that must look the same on phones,
+          tablets and desktop computers.
+        </p>
+      </section>
+
+      <section aria-labelledby="rn-heading" class="card">
+        <h2 id="rn-heading">3. React Native</h2>
+
+        <h3>What it is</h3>
+        <p>
+          React Native is a toolkit from Meta (the company behind Facebook). It uses JavaScript and React, the same
+          tools used by many websites. Unlike Cordova, its buttons and screens are real phone parts, so the app looks
+          and behaves like a regular phone app.
+        </p>
+
+        <h3>Main features</h3>
+        <ul>
+          <li>One code project that builds for both iPhone and Android.</li>
+          <li>Fast refresh, which shows code changes while the developer works.</li>
+          <li>A large library of free add-ons.</li>
+          <li>
+            A newer design, called the New Architecture, is now the standard. It lets JavaScript talk to phone parts
+            more directly.
+          </li>
+        </ul>
+
+        <h3>Platforms and devices</h3>
+        <p>
+          The main platforms are Android and iPhone. Windows and macOS are supported through add-ons maintained by
+          Microsoft.
+        </p>
+
+        <h3>Languages and development tools</h3>
+        <p>
+          Developers use JavaScript or TypeScript with React. Common tools are VS Code, Xcode, Android Studio and Expo,
+          a helper toolkit that makes setup easier.
+        </p>
+
+        <h3>Advantages</h3>
+        <ul>
+          <li>Large community, so help and add-ons are easy to find.</li>
+          <li>JavaScript and React skills are common, so hiring is easier.</li>
+          <li>The app feels native, with the phone's own buttons and menus.</li>
+          <li>Code can be shared with a React website, which can lower costs.</li>
+        </ul>
+
+        <h3>Disadvantages</h3>
+        <ul>
+          <li>Major upgrades can break add-ons and need extra work.</li>
+          <li>Some features need knowledge of native code (Swift or Kotlin).</li>
+          <li>For a very simple app, it has more moving parts than Cordova.</li>
+          <li>Quality of add-ons varies, so each one needs checking.</li>
+        </ul>
+
+        <h3>Best suited for</h3>
+        <p>
+          Mobile apps that need a native feel, companies that already build websites with React, and apps that share
+          logic with a web app.
+        </p>
+      </section>
+
+      <section aria-labelledby="decision-heading" class="card">
+        <h2 id="decision-heading">Which one should we choose?</h2>
+        <p>
+          There is no single right answer. The best choice depends on the skills we already have and how the app must
+          look and work. Use these questions to decide:
+        </p>
+        <ol>
+          <li>Do our developers already know JavaScript or React? If yes, React Native is the most natural choice.</li>
+          <li>Must the app look exactly the same on every device, with a custom design? If yes, Flutter is a strong choice.</li>
+          <li>Is the app simple, and do we only need to put an existing website on phones? If yes, Apache Cordova can work, but plan for its limited future.</li>
+        </ol>
+        <p>
+          <strong>Our suggestion:</strong> For a new app that we expect to keep for years, choose React Native or Flutter.
+          Avoid starting a long-term project on Apache Cordova unless the app is small and simple.
+        </p>
+      </section>
+
+      <section aria-labelledby="refs-heading" class="card">
+        <h2 id="refs-heading">References</h2>
+        <p>The links below were used for this report. Each one opens the official page or the original announcement.</p>
+        <ol class="references">
+          <li><a href="https://cordova.apache.org/docs/en/12.x/guide/support">Apache Cordova Platform Support</a> (https://cordova.apache.org/docs/en/12.x/guide/support)</li>
+          <li><a href="https://cordova.apache.org/announcements/2020/08/14/goodbye-phonegap.html">Apache Cordova announcement about PhoneGap, 2020</a> (https://cordova.apache.org/announcements/2020/08/14/goodbye-phonegap.html)</li>
+          <li><a href="https://medium.com/phonegap/update-for-customers-using-phonegap-and-phonegap-build-cc701c77502c">Adobe PhoneGap update for PhoneGap Build customers</a> (https://medium.com/phonegap/update-for-customers-using-phonegap-and-phonegap-build-cc701c77502c)</li>
+          <li><a href="https://dev.to/ionic/saying-goodbye-to-phonegap-1gp4">Ionic article: Saying Goodbye to PhoneGap</a> (https://dev.to/ionic/saying-goodbye-to-phonegap-1gp4)</li>
+          <li><a href="https://docs.flutter.dev/">Flutter Documentation</a> (https://docs.flutter.dev/)</li>
+          <li><a href="https://docs.flutter.dev/reference/supported-platforms">Flutter Supported Deployment Platforms</a> (https://docs.flutter.dev/reference/supported-platforms)</li>
+          <li><a href="https://dart.dev/">Dart Programming Language</a> (https://dart.dev/)</li>
+          <li><a href="https://reactnative.dev/docs/getting-started">React Native Getting Started Guide</a> (https://reactnative.dev/docs/getting-started)</li>
+          <li><a href="https://reactnative.dev/docs/new-architecture-intro">React Native New Architecture Introduction</a> (https://reactnative.dev/docs/new-architecture-intro)</li>
+          <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API">MDN Web Docs: Service Worker API</a> (https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API)</li>
+        </ol>
+        <p>Course material: "Going Native - PhoneGap" (Lesson 12), used for the history of PhoneGap and Cordova.</p>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Sources are listed in the References section. This page also works offline after its first visit.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
