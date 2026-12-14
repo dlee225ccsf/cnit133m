@@ -236,4 +236,76 @@ tbody tr:nth-child(even) td {
   .card h2 {
     font-size: 1.4rem;
   }
+
+  /* Comparison table: each row becomes a stacked card on phones */
+  .table-wrap {
+    border: none;
+    overflow: visible;
+  }
+
+  table,
+  tbody,
+  tr,
+  th,
+  td {
+    display: block;
+    width: 100%;
+    min-width: 0;
+  }
+
+  table {
+    font-size: 1rem;
+  }
+
+  caption {
+    display: block;
+    width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+    margin-bottom: 0.5rem;
+  }
+
+  /* Column headings are no longer needed; each cell shows its own label.
+     They stay in the page for screen readers. */
+  thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  tbody tr {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    margin-bottom: 1rem;
+    overflow: hidden;
+  }
+
+  tbody tr:nth-child(even) td {
+    background: var(--paper);
+  }
+
+  tbody th {
+    width: 100%;
+    background: var(--brand);
+    color: #ffffff;
+    border-top: 0;
+    padding: 0.6rem 0.75rem;
+  }
+
+  td {
+    padding: 0.5rem 0.75rem 0.6rem;
+  }
+
+  td::before {
+    content: attr(data-label);
+    display: block;
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: var(--brand);
+    margin-bottom: 0.1rem;
+  }
 }

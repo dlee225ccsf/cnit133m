@@ -1,7 +1,7 @@
 "use strict";
 
 // Bump this name whenever the cached files change, so visitors get the new version.
-const CACHE_NAME = "hybrid-solutions-report-v1";
+const CACHE_NAME = "hybrid-solutions-report-v2";
 
 // Files needed to show the whole report without a connection.
 const APP_FILES = [
